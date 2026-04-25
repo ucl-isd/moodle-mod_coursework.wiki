@@ -1,5 +1,5 @@
 ## Project Journey
-The **UCL Moodle team is leading on a collaborative project** to make Moodle support **marking workflows** where multiple markers are required, in order to meet the needs of Higher Education globally.
+The **University College London (UCL) Moodle team is leading on a collaborative project** to make Moodle support **marking workflows** where multiple markers are required, in order to meet the needs of Higher Education globally.
 
 We set out on this journey in **Summer 2024** deciding to take a dual track approach:
 - Work on a plugin based approach in the short/medium term to be able to deliver benefits to our institution quickly and use this to learn and refine what works with users before feeding this into the long term solution. 
