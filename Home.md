@@ -1,1 +1,2 @@
-Welcome to the moodle-mod_coursework wiki!
+- [Plugin Read Me](https://github.com/ucl-isd/moodle-mod_coursework#coursework-activity)
+- [Joining the Multiple Marking project](https://github.com/ucl-isd/moodle-mod_coursework/wiki/Joining-the-Multiple-Marking-project)
