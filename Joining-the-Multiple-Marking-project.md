@@ -2,7 +2,7 @@ The **UCL Moodle team is leading on a collaborative project** to make Moodle sup
 
 We set out on this journey in **Summer 2024** deciding to take a dual track approach:
 - Work on a plugin based approach in the short/medium term to be able to deliver benefits to our institution quickly and use this to learn and refine what works with users before feeding this into the long term solution. 
-- Work on implementing this in **"core" Moodle Assignment **in the long term as our strategic solution. 
+- Work on implementing this in **"core" Moodle Assignment** in the long term as our strategic solution. 
 
 The plugin approach we selected was to take the open sourced version of the **Coursework** plugin developed by [ULCC/CoSector](https://www.cosector.com/) with the [RVC](https://www.rvc.ac.uk/) and the [BLE](https://www.ble.ac.uk/) . UCL then dealt with the technical debt to make it work in Moodle 4.5, we then focussed on **improving the experience for markers, especially when agreeing feedback**, which can be seen in our [launch blog post](https://blogs.ucl.ac.uk/digital-education/2026/02/06/new-in-ucl-moodle-double-marking-candidate-numbers-the-assessment-creation-wizard/) and our [enhancements blog post](https://blogs.ucl.ac.uk/digital-education/2026/03/19/new-enhancements-to-the-moodle-coursework-double-marking-activity/). This has been **launched at UCL in February 2026** and is landing well so far.
 
