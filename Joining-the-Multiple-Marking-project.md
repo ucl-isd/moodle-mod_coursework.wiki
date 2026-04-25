@@ -1,3 +1,4 @@
+## Project Journey
 The **UCL Moodle team is leading on a collaborative project** to make Moodle support **marking workflows** where multiple markers are required, in order to meet the needs of Higher Education globally.
 
 We set out on this journey in **Summer 2024** deciding to take a dual track approach:
@@ -35,3 +36,11 @@ While the core Moodle phases of development are still building up the foundation
 This feedback would directly feed into the capabilities we build into the core Moodle Assignment in future phases.
 
 If you are interested to join the project, please do reach out to Alistair Spark via [LinkedIn](https://uk.linkedin.com/in/alistair-spark-5a642828) or [email](mailto:a.spark@ucl.ac.uk). 
+
+## Next Phases of Development
+The next phases of core Moodle Assignment development are well documented in the [Moodle Tracker](https://moodle.atlassian.net/browse/MDL-86005)
+
+In general we want to develop the flexibility into core but leave space for institution-specific logic to live in plugin space.
+
+As our developments at UCL are user research driven, this will also bring in feedback about wider aspects of Moodle Assignment which we are also likely to work on along the way. e.g. Advanced Grading Methods and PDF annotation have come up a few times.
+
