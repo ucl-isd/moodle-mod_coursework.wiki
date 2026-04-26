@@ -35,6 +35,8 @@ You will also **gain the ability to share back your experience and learn from ot
 While the core Moodle phases of development are still building up the foundations to allow fully formed processes to take place, this is already available in Coursework now, and we would encourage you to use this even on limited basis in order to gather feedback from your institution. 
 This feedback would directly feed into the capabilities we build into the core Moodle Assignment in future phases.
 
+Depending on how much funding you have available for this, you could either **jointly fund one of the planned phases** or **fully fund a phase**. 
+
 If you are interested to join the project, please do reach out to Alistair Spark via [LinkedIn](https://uk.linkedin.com/in/alistair-spark-5a642828) or [email](mailto:a.spark@ucl.ac.uk). 
 
 ## Next Phases of Development
